@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact - Shaurya Doshi</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <nav>
+    <span class="logo">Shaurya Doshi</span>
+    <a href="index.html">Home</a>
+    <a href="resume.html">Resume</a>
+    <a href="education.html">Education</a>
+    <a href="experience.html">Projects &amp; Experience</a>
+    <a href="hobbies.html">Hobbies</a>
+    <a href="quote.html">Quote</a>
+    <a href="contact.html" class="active">Contact</a>
+    <a href="feedback.html">Feedback</a>
+  </nav>
+
+  <div class="page">
+
+    <h1>Contact Me</h1>
+    <p>Feel free to reach out! Any message sent below will be delivered directly to my email inbox (<strong>shauryadoshi9@gmail.com</strong>).</p>
+
+    <div class="contact-grid">
+      <div class="contact-info">
+        <h2 style="margin-top: 0; font-size: 18px;">Direct Info</h2>
+        <p>📧 Email: <a href="mailto:shauryadoshi9@gmail.com">shauryadoshi9@gmail.com</a></p>
+        <p>📱 Phone: <span>+91 81410 63673</span></p>
+        <p>📍 Location: <span>Visnagar, Gujarat, India</span></p>
+        <p>📅 Date of Birth: <span>02 August 2007</span></p>
+        <br>
+        <h2 style="margin-top: 0; font-size: 18px;">Profiles</h2>
+        <p>💼 LinkedIn: <a href="https://linkedin.com/in/shaurya-doshi-2aug07" target="_blank">shaurya-doshi-2aug07</a></p>
+        <p>💻 GitHub: <a href="https://github.com/shauryadoshi9" target="_blank">shauryadoshi9</a></p>
+        <p>⚡ LeetCode: <a href="https://leetcode.com/SHAURYADOSHI" target="_blank">SHAURYADOSHI</a></p>
+        <p>🏆 Codeforces: <a href="https://codeforces.com/profile/shaurya9" target="_blank">shaurya9</a></p>
+      </div>
+
+      <div class="form-section">
+        <h2>Send a Direct Email Message</h2>
+        <!-- FormSubmit Integration: sends directly to shauryadoshi9@gmail.com -->
+        <form action="https://formsubmit.co/shauryadoshi9@gmail.com" method="POST">
+          <!-- FormSubmit Configuration -->
+          <input type="hidden" name="_subject" value="📩 New Portfolio Message for Shaurya!">
+          <input type="hidden" name="_template" value="table">
+          <input type="hidden" name="_captcha" value="false">
+
+          <label for="name">Your Name *</label>
+          <input type="text" id="name" name="Sender Name" required placeholder="Enter your full name" />
+
+          <label for="email">Your Email *</label>
+          <input type="email" id="email" name="Sender Email" required placeholder="Enter your email address" />
+
+          <label for="subject">Subject</label>
+          <input type="text" id="subject" name="Subject" placeholder="Project inquiry, Collaboration, etc." />
+
+          <label for="message">Message *</label>
+          <textarea id="message" name="Message" required placeholder="Write your message here..."></textarea>
+
+          <div>
+            <button type="submit">✉️ Send Message to My Email</button>
+            <button type="reset">Reset</button>
+          </div>
+        </form>
+      </div>
+    </div>
+
+  </div>
+
+  <footer>
+    Shaurya Doshi &nbsp;|&nbsp; &copy; 2026 &nbsp;|&nbsp;
+    <a href="mailto:shauryadoshi9@gmail.com">shauryadoshi9@gmail.com</a>
+  </footer>
+
+</body>
+</html>

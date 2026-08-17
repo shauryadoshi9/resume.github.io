@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hobbies &amp; Interests - Shaurya Doshi</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    .hobby-featured-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 22px;
+      margin-bottom: 30px;
+    }
+    .hobby-card-img {
+      width: 100%;
+      height: 340px;
+      object-fit: cover;
+      border-radius: 8px;
+      margin-bottom: 14px;
+      border: 2px solid var(--border-color);
+      box-shadow: var(--shadow-sm);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    .badminton-img {
+      object-position: center 25%;
+    }
+    .chess-img {
+      object-position: center center;
+    }
+    .music-img {
+      object-position: center 20%;
+    }
+    .content-img {
+      object-position: center center;
+    }
+    .hobby-card-img:hover {
+      transform: scale(1.02);
+      box-shadow: var(--shadow-md);
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <span class="logo">Shaurya Doshi</span>
+    <a href="index.html">Home</a>
+    <a href="resume.html">Resume</a>
+    <a href="education.html">Education</a>
+    <a href="experience.html">Projects &amp; Experience</a>
+    <a href="hobbies.html" class="active">Hobbies</a>
+    <a href="quote.html">Quote</a>
+    <a href="contact.html">Contact</a>
+    <a href="feedback.html">Feedback</a>
+  </nav>
+
+  <div class="page">
+
+    <h1>Hobbies &amp; Personal Interests</h1>
+    <p>Outside of coding and AI research, here are the core pursuits that fuel my strategic thinking, athletic discipline, creative content creation, and continuous learning.</p>
+
+    <!-- Featured Hobbies Spotlight Grid -->
+    <div class="hobby-featured-grid">
+      
+      <!-- Badminton Spotlight -->
+      <div class="feature-card" style="border-top: 5px solid var(--accent-blue);">
+        <img src="badminton.jpg" alt="Shaurya Doshi - Badminton Player" class="hobby-card-img badminton-img">
+        <div style="font-size: 12.5px; font-weight: 700; color: var(--accent-blue); text-transform: uppercase; letter-spacing: 0.8px; margin-bottom: 2px;">🏸 Athletic Excellence</div>
+        <h2 style="margin-top: 0; font-size: 20px; color: var(--primary-navy); margin-bottom: 4px;">Badminton</h2>
+        <p style="font-size: 13px; font-weight: 700; color: var(--accent-blue); margin-bottom: 8px;">State Qualified Player</p>
+        <p style="font-size: 13px; line-height: 1.5; color: #334155;">
+          State Qualified Badminton Player. Training on court builds high-speed agility, competitive focus, and physical endurance under pressure.
+        </p>
+      </div>
+
+      <!-- Chess Spotlight -->
+      <div class="feature-card" style="border-top: 5px solid var(--primary-navy);">
+        <img src="chess.jpg" alt="Shaurya Doshi Playing Chess" class="hobby-card-img chess-img">
+        <div style="font-size: 12.5px; font-weight: 700; color: var(--primary-navy); text-transform: uppercase; letter-spacing: 0.8px; margin-bottom: 2px;">♟️ Strategic Mastery</div>
+        <h2 style="margin-top: 0; font-size: 20px; color: var(--primary-navy); margin-bottom: 4px;">Chess</h2>
+        <p style="font-size: 13px; font-weight: 700; color: var(--accent-blue); margin-bottom: 8px;">Tactical &amp; Strategic Calculation</p>
+        <p style="font-size: 13px; line-height: 1.5; color: #334155;">
+          Competitive chess player focused on deep tactical calculation and positional strategy, strengthening analytical decision-making.
+        </p>
+      </div>
+
+      <!-- Content Creation Spotlight -->
+      <div class="feature-card" style="border-top: 5px solid #10B981;">
+        <img src="content_creation.jpg" alt="Shaurya Doshi Writing Content" class="hobby-card-img content-img">
+        <div style="font-size: 12.5px; font-weight: 700; color: #10B981; text-transform: uppercase; letter-spacing: 0.8px; margin-bottom: 2px;">✍️ Content Creation &amp; Writing</div>
+        <h2 style="margin-top: 0; font-size: 20px; color: var(--primary-navy); margin-bottom: 4px;">Content Creation</h2>
+        <p style="font-size: 13px; font-weight: 700; color: var(--accent-blue); margin-bottom: 8px;">Storytelling &amp; Institutional Media</p>
+        <p style="font-size: 13px; line-height: 1.5; color: #334155;">
+          Drafting high-impact promotional materials, newsletters, and articles for organizations like The Readers' Community (TRC) and Viksit Bharat Youth Leaders dialogues.
+        </p>
+      </div>
+
+      <!-- Music & Focus Spotlight -->
+      <div class="feature-card" style="border-top: 5px solid #2563EB;">
+        <img src="music.jpg" alt="Shaurya Doshi Listening to Music & Reading" class="hobby-card-img music-img">
+        <div style="font-size: 12.5px; font-weight: 700; color: #2563EB; text-transform: uppercase; letter-spacing: 0.8px; margin-bottom: 2px;">🎵 Music &amp; Deep Work</div>
+        <h2 style="margin-top: 0; font-size: 20px; color: var(--primary-navy); margin-bottom: 4px;">Music &amp; Reading</h2>
+        <p style="font-size: 13px; font-weight: 700; color: var(--accent-blue); margin-bottom: 8px;">Focus, Relaxation &amp; Growth</p>
+        <p style="font-size: 13px; line-height: 1.5; color: #334155;">
+          Unwinding with music during deep coding sessions and reading foundational works (<em>Atomic Habits</em>, <em>Deep Work</em>, <em>Bhagavad Gita</em>, <em>48 Laws of Power</em>).
+        </p>
+      </div>
+
+    </div>
+
+    <h2>Design Pursuits</h2>
+    <div class="card-grid">
+
+      <div class="feature-card">
+        <div style="font-size: 32px; margin-bottom: 10px;">🎨</div>
+        <h3>Designing</h3>
+        <p style="font-weight: 700; color: var(--accent-blue); margin-bottom: 6px;">Graphic &amp; Layout Design</p>
+        <p>Designing newsletters and creative assets as Head &amp; Designer for DDU Chronicles Alumni Association.</p>
+      </div>
+
+      <div class="feature-card">
+        <div style="font-size: 32px; margin-bottom: 10px;">📚</div>
+        <h3>Reading Literature</h3>
+        <p style="font-weight: 700; color: var(--accent-blue); margin-bottom: 6px;">Philosophical &amp; Fictional Works</p>
+        <p>Avid reader of timeless philosophy and engaging fictional novels for continuous personal growth.</p>
+      </div>
+
+    </div>
+
+  </div>
+
+  <footer>
+    Shaurya Doshi &nbsp;|&nbsp; &copy; 2026 &nbsp;|&nbsp;
+    <a href="mailto:shauryadoshi9@gmail.com">shauryadoshi9@gmail.com</a>
+  </footer>
+
+</body>
+</html>

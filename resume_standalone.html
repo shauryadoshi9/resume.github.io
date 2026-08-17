@@ -1,0 +1,879 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SHAURYA DOSHI - Resume</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --primary-navy: #0D2346;
+      --sidebar-blue: #0A1D37;
+      --accent-blue: #1C4587;
+      --bright-blue: #2B6CB0;
+      --light-blue-bg: #F0F4F8;
+      --text-dark: #1E293B;
+      --text-muted: #64748B;
+      --border-color: #CBD5E1;
+      --white: #FFFFFF;
+      --font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: var(--font-family);
+      background-color: #E2E8F0;
+      color: var(--text-dark);
+      line-height: 1.5;
+    }
+
+    .action-bar {
+      max-width: 960px;
+      margin: 15px auto 0 auto;
+      display: flex;
+      justify-content: flex-end;
+      padding: 0 10px;
+    }
+
+    .btn-print {
+      background-color: var(--accent-blue);
+      color: var(--white);
+      border: none;
+      padding: 10px 20px;
+      font-size: 14px;
+      font-weight: 600;
+      border-radius: 6px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+      transition: background-color 0.2s;
+    }
+
+    .btn-print:hover {
+      background-color: var(--primary-navy);
+    }
+
+    .resume-container {
+      max-width: 960px;
+      margin: 15px auto 30px auto;
+      background-color: var(--white);
+      display: flex;
+      box-shadow: 0 10px 25px rgba(13, 35, 70, 0.15);
+      border-radius: 4px;
+      overflow: hidden;
+      min-height: 1100px;
+    }
+
+    /* Left Sidebar */
+    .resume-sidebar {
+      width: 33%;
+      background-color: var(--sidebar-blue);
+      color: var(--white);
+      padding: 28px 18px;
+      font-size: 13px;
+    }
+
+    .sidebar-contact {
+      margin-bottom: 22px;
+    }
+
+    .contact-item {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 11px;
+      font-size: 12px;
+      word-break: break-word;
+    }
+
+    .contact-item a {
+      color: #E2E8F0;
+      text-decoration: none;
+    }
+
+    .contact-item a:hover {
+      color: #93C5FD;
+    }
+
+    .icon-circle {
+      width: 26px;
+      height: 26px;
+      border-radius: 50%;
+      background-color: rgba(255, 255, 255, 0.15);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .icon-circle svg {
+      width: 14px;
+      height: 14px;
+      stroke: var(--white);
+    }
+
+    .brand-icon {
+      font-weight: 700;
+      font-size: 11px;
+      color: var(--white);
+    }
+
+    .brand-icon svg {
+      width: 14px;
+      height: 14px;
+      fill: var(--white);
+    }
+
+    .sidebar-section {
+      margin-bottom: 22px;
+    }
+
+    .sidebar-title {
+      font-size: 13.5px;
+      font-weight: 700;
+      letter-spacing: 0.8px;
+      color: var(--white);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 5px;
+    }
+
+    .sidebar-icon {
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      background-color: var(--accent-blue);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .sidebar-icon svg {
+      width: 12px;
+      height: 12px;
+      stroke: var(--white);
+    }
+
+    .sidebar-divider {
+      height: 1px;
+      background-color: rgba(255, 255, 255, 0.2);
+      margin-bottom: 10px;
+    }
+
+    .edu-block {
+      margin-bottom: 12px;
+    }
+
+    .edu-institution {
+      font-size: 12.5px;
+      font-weight: 700;
+      color: var(--white);
+      margin-bottom: 2px;
+    }
+
+    .edu-row {
+      display: flex;
+      justify-content: space-between;
+      font-size: 11px;
+      color: #93C5FD;
+      font-style: italic;
+      margin-bottom: 3px;
+    }
+
+    .edu-sub {
+      font-size: 11.5px;
+      color: #CBD5E1;
+    }
+
+    .edu-list {
+      padding-left: 15px;
+      font-size: 11.5px;
+      color: #E2E8F0;
+    }
+
+    .edu-list li {
+      margin-bottom: 2px;
+    }
+
+    .skill-group {
+      margin-bottom: 10px;
+    }
+
+    .skill-category {
+      font-size: 11.5px;
+      font-weight: 700;
+      color: #93C5FD;
+      margin-bottom: 2px;
+    }
+
+    .skill-items {
+      font-size: 11.5px;
+      color: #E2E8F0;
+      line-height: 1.35;
+    }
+
+    .soft-skills-list, .languages-list {
+      padding-left: 15px;
+      font-size: 11.5px;
+      color: #E2E8F0;
+    }
+
+    .soft-skills-list li, .languages-list li {
+      margin-bottom: 2px;
+    }
+
+    /* Right Main Area */
+    .resume-main {
+      width: 67%;
+      padding: 30px 25px;
+      background-color: var(--white);
+    }
+
+    .main-header {
+      margin-bottom: 20px;
+      border-bottom: 2px solid #E2E8F0;
+      padding-bottom: 12px;
+    }
+
+    .candidate-name {
+      font-size: 30px;
+      font-weight: 800;
+      color: var(--primary-navy);
+      letter-spacing: 0.8px;
+      line-height: 1.1;
+      margin-bottom: 4px;
+    }
+
+    .candidate-degree {
+      font-size: 12.5px;
+      font-weight: 700;
+      color: var(--text-muted);
+      letter-spacing: 0.5px;
+      margin-bottom: 4px;
+    }
+
+    .candidate-title {
+      font-size: 13.5px;
+      font-weight: 600;
+      color: var(--primary-navy);
+      margin-bottom: 10px;
+    }
+
+    .highlight-text {
+      color: var(--accent-blue);
+      font-weight: 700;
+    }
+
+    .candidate-summary {
+      font-size: 12.5px;
+      line-height: 1.45;
+      color: #334155;
+    }
+
+    .main-section {
+      margin-bottom: 18px;
+    }
+
+    .section-title {
+      font-size: 14.5px;
+      font-weight: 800;
+      color: var(--primary-navy);
+      letter-spacing: 0.8px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      border-bottom: 1.5px solid var(--primary-navy);
+      padding-bottom: 4px;
+      margin-bottom: 12px;
+    }
+
+    .section-icon {
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      background-color: var(--primary-navy);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .section-icon svg {
+      width: 13px;
+      height: 13px;
+      stroke: var(--white);
+    }
+
+    .project-card {
+      margin-bottom: 12px;
+    }
+
+    .project-header {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 3px;
+    }
+
+    .project-bullet-icon {
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      background-color: var(--accent-blue);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--white);
+      flex-shrink: 0;
+    }
+
+    .project-bullet-icon svg {
+      width: 12px;
+      height: 12px;
+    }
+
+    .project-title {
+      font-size: 13.5px;
+      font-weight: 700;
+      color: var(--primary-navy);
+    }
+
+    .project-bullets {
+      padding-left: 30px;
+      font-size: 11.5px;
+      color: #334155;
+      margin-bottom: 3px;
+    }
+
+    .project-bullets li {
+      margin-bottom: 2px;
+    }
+
+    .tech-stack {
+      font-size: 11px;
+      color: var(--accent-blue);
+      padding-left: 30px;
+    }
+
+    .leadership-item {
+      margin-bottom: 8px;
+      font-size: 11.5px;
+    }
+
+    .leadership-header {
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      margin-bottom: 1px;
+    }
+
+    .role-title {
+      color: var(--primary-navy);
+    }
+
+    .org-name {
+      font-weight: 600;
+      color: var(--text-dark);
+    }
+
+    .role-desc {
+      padding-left: 12px;
+      font-size: 11.5px;
+      color: var(--text-muted);
+    }
+
+    .achievements-list, .certifications-list {
+      padding-left: 16px;
+      font-size: 11.5px;
+      color: #334155;
+    }
+
+    .achievements-list li, .certifications-list li {
+      margin-bottom: 3px;
+    }
+
+    .other-hackathons {
+      margin-top: 6px;
+      padding-left: 16px;
+    }
+
+    .other-title {
+      font-size: 11.5px;
+      font-weight: 700;
+      color: var(--primary-navy);
+      margin-bottom: 2px;
+    }
+
+    .hackathon-tags {
+      font-size: 11px;
+      color: var(--text-muted);
+    }
+
+    .hobbies-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+      margin-top: 6px;
+    }
+
+    .hobby-item {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      padding: 6px;
+    }
+
+    .hobby-item.wide-hobby {
+      grid-column: span 3;
+    }
+
+    .hobby-icon {
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      background-color: var(--light-blue-bg);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 3px;
+    }
+
+    .hobby-icon svg {
+      width: 16px;
+      height: 16px;
+      stroke: var(--primary-navy);
+    }
+
+    .hobby-label {
+      font-size: 11.5px;
+      font-weight: 700;
+      color: var(--primary-navy);
+    }
+
+    .hobby-sub {
+      font-size: 10px;
+      color: var(--text-muted);
+    }
+
+    @media print {
+      .no-print {
+        display: none !important;
+      }
+      body {
+        background-color: white !important;
+      }
+      .resume-container {
+        box-shadow: none !important;
+        margin: 0 !important;
+        width: 100% !important;
+        max-width: 100% !important;
+      }
+      .repo-link {
+        display: none !important;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="action-bar no-print">
+    <button onclick="window.print()" class="btn-print">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 6 2 18 2 18 9"></polyline><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path><rect x="6" y="14" width="12" height="8"></rect></svg>
+      Print / Save PDF
+    </button>
+  </div>
+
+  <div class="resume-container">
+    <!-- Left Sidebar -->
+    <aside class="resume-sidebar">
+      
+      <!-- Contact Info Section -->
+      <div class="sidebar-contact">
+        <div class="contact-item">
+          <span class="icon-circle">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+          </span>
+          <a href="mailto:shauryadoshi9@gmail.com">shauryadoshi9@gmail.com</a>
+        </div>
+
+        <div class="contact-item">
+          <span class="icon-circle">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+          </span>
+          <span>+91 81410 63673</span>
+        </div>
+
+        <div class="contact-item">
+          <span class="icon-circle">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+          </span>
+          <span>Visnagar, Gujarat, India</span>
+        </div>
+
+        <div class="contact-item">
+          <span class="icon-circle">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line></svg>
+          </span>
+          <span>02 August 2007</span>
+        </div>
+
+        <div class="contact-item">
+          <span class="icon-circle brand-icon">in</span>
+          <a href="https://linkedin.com/in/shaurya-doshi-2aug07" target="_blank">linkedin.com/in/shaurya-doshi-2aug07</a>
+        </div>
+
+        <div class="contact-item">
+          <span class="icon-circle">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
+          </span>
+          <a href="https://github.com/shauryadoshi9" target="_blank">github.com/shauryadoshi9</a>
+        </div>
+
+        <div class="contact-item">
+          <span class="icon-circle brand-icon">LT</span>
+          <a href="https://leetcode.com/SHAURYADOSHI" target="_blank">LeetCode: SHAURYADOSHI</a>
+        </div>
+
+        <div class="contact-item">
+          <span class="icon-circle brand-icon">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.5 9.5h3v10.5h-3zM10.5 4.5h3v15.5h-3zM16.5 13.5h3v6.5h-3z"/></svg>
+          </span>
+          <a href="https://codeforces.com/profile/shaurya9" target="_blank">Codeforces: shaurya9</a>
+        </div>
+      </div>
+
+      <!-- Education Section -->
+      <div class="sidebar-section">
+        <h2 class="sidebar-title">
+          <span class="sidebar-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10v6M2 10l10-5 10 5-10 5z"></path><path d="M6 12v5c3 3 9 3 12 0v-5"></path></svg>
+          </span>
+          EDUCATION
+        </h2>
+        <div class="sidebar-divider"></div>
+
+        <div class="edu-block">
+          <h3 class="edu-institution">Dharmsinh Desai University, Nadiad</h3>
+          <div class="edu-row">
+            <span class="edu-degree">B.Tech – Information Technology</span>
+            <span class="edu-date">2025 – 2029</span>
+          </div>
+          <ul class="edu-list">
+            <li>CGPA (Overall): <strong>7.8 / 10</strong></li>
+            <li>Semester 1 CGPA: <strong>8.1 / 10</strong></li>
+            <li>Semester 2 CGPA: <strong>7.5 / 10</strong></li>
+          </ul>
+        </div>
+
+        <div class="edu-block">
+          <h3 class="edu-institution">Higher Secondary (PCM)</h3>
+          <p class="edu-sub">SRMP Nootan Global School</p>
+        </div>
+
+        <div class="edu-block">
+          <h3 class="edu-institution">Secondary Education</h3>
+          <p class="edu-sub">Lords International School</p>
+        </div>
+      </div>
+
+      <!-- Technical Skills Section -->
+      <div class="sidebar-section">
+        <h2 class="sidebar-title">
+          <span class="sidebar-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"></circle><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"></path></svg>
+          </span>
+          TECHNICAL SKILLS
+        </h2>
+        <div class="sidebar-divider"></div>
+
+        <div class="skill-group">
+          <h4 class="skill-category">Programming Languages</h4>
+          <p class="skill-items">C, C++, Java, Python</p>
+        </div>
+
+        <div class="skill-group">
+          <h4 class="skill-category">Web Technologies</h4>
+          <p class="skill-items">HTML, CSS</p>
+        </div>
+
+        <div class="skill-group">
+          <h4 class="skill-category">AI / Machine Learning</h4>
+          <p class="skill-items">LangChain, Google Gemini API, Retrieval-Augmented Generation (RAG), TensorFlow, PyTorch</p>
+        </div>
+
+        <div class="skill-group">
+          <h4 class="skill-category">Tools &amp; Platforms</h4>
+          <p class="skill-items">Git, GitHub, VS Code, Docker, Linux, Streamlit, Google Colab, Jupyter Notebook, Kaggle, Atlassian Jira, Trello, Figma, Canva, draw.io</p>
+        </div>
+      </div>
+
+      <!-- Soft Skills Section -->
+      <div class="sidebar-section">
+        <h2 class="sidebar-title">
+          <span class="sidebar-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+          </span>
+          SOFT SKILLS
+        </h2>
+        <div class="sidebar-divider"></div>
+
+        <ul class="soft-skills-list">
+          <li>Leadership</li>
+          <li>Public Speaking</li>
+          <li>Team Management</li>
+          <li>Problem Solving</li>
+          <li>Creativity</li>
+          <li>Fast Learner</li>
+          <li>Communication</li>
+          <li>Time Management</li>
+          <li>Ability to Perform Under Pressure</li>
+        </ul>
+      </div>
+
+      <!-- Languages Section -->
+      <div class="sidebar-section">
+        <h2 class="sidebar-title">
+          <span class="sidebar-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg>
+          </span>
+          LANGUAGES
+        </h2>
+        <div class="sidebar-divider"></div>
+
+        <ul class="languages-list">
+          <li>English</li>
+          <li>Hindi</li>
+          <li>Gujarati</li>
+        </ul>
+      </div>
+
+    </aside>
+
+    <!-- Main Content Area -->
+    <main class="resume-main">
+      
+      <!-- Main Header -->
+      <header class="main-header">
+        <h1 class="candidate-name">SHAURYA DOSHI</h1>
+        <p class="candidate-degree">B.TECH INFORMATION TECHNOLOGY (2025 – 2029)</p>
+        <p class="candidate-title">Aspiring <span class="highlight-text">AI Engineer</span> | <span class="highlight-text">Generative AI Enthusiast</span></p>
+        <p class="candidate-summary">
+          Motivated and passionate pre-final year B.Tech IT student with strong foundations in programming and a deep interest in Artificial Intelligence and Generative AI. Actively building AI-powered projects and participating in hackathons to solve real-world problems.
+        </p>
+      </header>
+
+      <!-- Projects Section -->
+      <section class="main-section">
+        <h2 class="section-title">
+          <span class="section-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path></svg>
+          </span>
+          PROJECTS
+        </h2>
+
+        <!-- Project Item 1 -->
+        <div class="project-card">
+          <div class="project-header">
+            <span class="project-bullet-icon">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a2 2 0 0 1 2 2v2h2a2 2 0 0 1 2 2v2h1a2 2 0 0 1 2 2v6a2 2 0 0 1-2 2h-1v2a2 2 0 0 1-2 2h-2v1a2 2 0 0 1-4 0v-1H8a2 2 0 0 1-2-2v-2H5a2 2 0 0 1-2-2v-6a2 2 0 0 1 2-2h1V8a2 2 0 0 1 2-2h2V4a2 2 0 0 1 2-2zM9 9a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3zm6 0a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3z"/></svg>
+            </span>
+            <h3 class="project-title">
+              Domain-Specific RAG Chatbot
+              <a href="https://github.com/shauryadoshi9/domain_rag_chatbot.github.io" target="_blank" class="repo-link" style="font-size: 11px; font-weight: 600; color: var(--accent-blue); text-decoration: none; margin-left: 6px;">[🔗 GitHub Repo]</a>
+            </h3>
+          </div>
+          <ul class="project-bullets">
+            <li>Developed an AI-powered chatbot using Retrieval-Augmented Generation (RAG).</li>
+            <li>Implemented PDF document processing, vector embeddings, semantic search, and source-based responses.</li>
+            <li>Integrated LangChain, FAISS, Streamlit, and Google Gemini API.</li>
+          </ul>
+          <p class="tech-stack"><strong>Tech Stack:</strong> Python, LangChain, FAISS, Streamlit, Google Gemini API</p>
+        </div>
+
+        <!-- Project Item 2 -->
+        <div class="project-card">
+          <div class="project-header">
+            <span class="project-bullet-icon">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-5 14H7v-2h7v2zm3-4H7v-2h10v2zm0-4H7V7h10v2z"/></svg>
+            </span>
+            <h3 class="project-title">
+              AI Resume Analyzer
+              <a href="https://github.com/shauryadoshi9/ai_resume_analyzer" target="_blank" class="repo-link" style="font-size: 11px; font-weight: 600; color: var(--accent-blue); text-decoration: none; margin-left: 6px;">[🔗 GitHub Repo]</a>
+            </h3>
+          </div>
+          <ul class="project-bullets">
+            <li>Built an intelligent resume analysis platform that evaluates resumes and provides AI-generated feedback for improvement.</li>
+            <li>Focused on ATS optimization and resume enhancement using Generative AI.</li>
+          </ul>
+          <p class="tech-stack"><strong>Tech Stack:</strong> Python, Streamlit, Google Gemini API</p>
+        </div>
+
+        <!-- Project Item 3 -->
+        <div class="project-card">
+          <div class="project-header">
+            <span class="project-bullet-icon">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3L1 9l11 6 9-4.91V17h2V9L12 3zM5 13.18v4L12 21l7-3.82v-4L12 17l-7-3.82z"/></svg>
+            </span>
+            <h3 class="project-title">
+              Study Assistant AI
+              <a href="https://github.com/shauryadoshi9/langchain" target="_blank" class="repo-link" style="font-size: 11px; font-weight: 600; color: var(--accent-blue); text-decoration: none; margin-left: 6px;">[🔗 GitHub Repo]</a>
+            </h3>
+          </div>
+          <ul class="project-bullets">
+            <li>Developed an AI-powered study assistant using LangChain and Google Gemini API.</li>
+            <li>Helps students understand concepts, solve academic doubts, and prepare for examinations through conversational AI.</li>
+          </ul>
+          <p class="tech-stack"><strong>Tech Stack:</strong> Python, LangChain, Google Gemini API</p>
+        </div>
+
+      </section>
+
+      <!-- Leadership & Positions Section -->
+      <section class="main-section">
+        <h2 class="section-title">
+          <span class="section-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
+          </span>
+          LEADERSHIP &amp; POSITIONS
+        </h2>
+
+        <div class="leadership-item">
+          <div class="leadership-header">
+            <span class="role-title">• <strong>Head &amp; Designer</strong></span>
+            <span class="org-name">DDU Chronicles – Alumni Association</span>
+          </div>
+          <p class="role-desc">Designed newsletters and managed creative content.</p>
+        </div>
+
+        <div class="leadership-item">
+          <div class="leadership-header">
+            <span class="role-title">• <strong>Junior Associate – Content Writing</strong></span>
+            <span class="org-name">The Readers' Community (TRC)</span>
+          </div>
+          <p class="role-desc">Created engaging content and promotional material for club activities.</p>
+        </div>
+
+        <div class="leadership-item">
+          <div class="leadership-header">
+            <span class="role-title">• <strong>Event Management Team</strong></span>
+            <span class="org-name">Sports Club</span>
+          </div>
+          <p class="role-desc">Coordinated and managed university sports events.</p>
+        </div>
+      </section>
+
+      <!-- Achievements Section -->
+      <section class="main-section">
+        <h2 class="section-title">
+          <span class="section-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"></path><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"></path><path d="M4 22h16"></path><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"></path><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"></path><path d="M18 2H6v7a6 6 0 0 0 12 0V2z"></path></svg>
+          </span>
+          ACHIEVEMENTS
+        </h2>
+
+        <ul class="achievements-list">
+          <li>Finalist &amp; Presenter at Viksit Bharat Young Leaders Dialogue (National Youth Festival 2026).</li>
+          <li>Participated in a discussion with the Chief Minister of Gujarat, Bhupendra Patel, on Viksit Gujarat and youth participation.</li>
+          <li>Participated in 6+ Hackathons.</li>
+          <li>State Qualified Badminton Player.</li>
+          <li>Solved 51+ LeetCode problems and actively practicing Competitive Programming.</li>
+        </ul>
+      </section>
+
+      <!-- Certifications Section -->
+      <section class="main-section">
+        <h2 class="section-title">
+          <span class="section-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="7"></circle><polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"></polyline></svg>
+          </span>
+          CERTIFICATIONS
+        </h2>
+
+        <ul class="certifications-list">
+          <li>Artificial Intelligence Internship &amp; Project-Based Learning Program – UNLOX Edge</li>
+          <li>Artificial Intelligence Course Completion – UNLOX</li>
+          <li>DUHacks 5.0 – National Level Hackathon</li>
+          <li>Tech Sprint Hackathon – CHARUSAT</li>
+        </ul>
+
+        <div class="other-hackathons">
+          <h4 class="other-title">Other Hackathons (Participation)</h4>
+          <p class="hackathon-tags">Tic Tac Toe Hackathon &nbsp;|&nbsp; Odoo Gujarat Vidhyapith &nbsp;|&nbsp; Odoo LDCE</p>
+        </div>
+      </section>
+
+      <!-- Hobbies & Interests Section -->
+      <section class="main-section">
+        <h2 class="section-title">
+          <span class="section-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+          </span>
+          HOBBIES &amp; INTERESTS
+        </h2>
+
+        <div class="hobbies-grid">
+          <div class="hobby-item">
+            <div class="hobby-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"></circle><path d="M12 3v18M3 12h18"></path></svg>
+            </div>
+            <span class="hobby-label">Badminton</span>
+            <span class="hobby-sub">(State Qualified)</span>
+          </div>
+
+          <div class="hobby-item">
+            <div class="hobby-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 22h8M9 18h6M10 14h4M9 10h6l-1 4h-4l-1-4zM12 2a2 2 0 1 0 0 4 2 2 0 0 0 0-4z"></path></svg>
+            </div>
+            <span class="hobby-label">Chess</span>
+          </div>
+
+          <div class="hobby-item">
+            <div class="hobby-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18V5l12-2v13"></path><circle cx="6" cy="18" r="3"></circle><circle cx="18" cy="16" r="3"></circle></svg>
+            </div>
+            <span class="hobby-label">Music</span>
+          </div>
+
+          <div class="hobby-item">
+            <div class="hobby-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"></path><path d="M18.5 2.5a2.121 2.121 0 0 1 3 3L12 15l-4 1 1-4 9.5-9.5z"></path></svg>
+            </div>
+            <span class="hobby-label">Content Creation</span>
+          </div>
+
+          <div class="hobby-item">
+            <div class="hobby-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 19l7-7 3 3-7 7-3-3z"></path><path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"></path><path d="M2 2l7.586 7.586"></path><circle cx="11" cy="11" r="2"></circle></svg>
+            </div>
+            <span class="hobby-label">Designing</span>
+          </div>
+
+          <div class="hobby-item wide-hobby">
+            <div class="hobby-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg>
+            </div>
+            <span class="hobby-label">Reading</span>
+            <span class="hobby-sub">(Bhagavad Gita, 48 Laws of Power &amp; Fictional Novels)</span>
+          </div>
+        </div>
+      </section>
+
+    </main>
+  </div>
+
+</body>
+
+</html>

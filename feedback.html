@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Feedback - Shaurya Doshi</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <nav>
+    <span class="logo">Shaurya Doshi</span>
+    <a href="index.html">Home</a>
+    <a href="resume.html">Resume</a>
+    <a href="education.html">Education</a>
+    <a href="experience.html">Projects &amp; Experience</a>
+    <a href="hobbies.html">Hobbies</a>
+    <a href="quote.html">Quote</a>
+    <a href="contact.html">Contact</a>
+    <a href="feedback.html" class="active">Feedback</a>
+  </nav>
+
+  <div class="page">
+
+    <h1>Website Feedback</h1>
+    <p>Please share your feedback or suggestions! Submissions are sent directly to my email inbox (<strong>shauryadoshi9@gmail.com</strong>).</p>
+
+    <div class="form-section" style="max-width: 650px;">
+      <!-- FormSubmit Integration -->
+      <form action="https://formsubmit.co/shauryadoshi9@gmail.com" method="POST">
+        <input type="hidden" name="_subject" value="⭐ New Portfolio Feedback Received!">
+        <input type="hidden" name="_template" value="table">
+        <input type="hidden" name="_captcha" value="false">
+        
+        <label for="fb-name">Your Name</label>
+        <input type="text" id="fb-name" name="Reviewer Name" placeholder="Enter your name" />
+
+        <label for="fb-email">Your Email</label>
+        <input type="email" id="fb-email" name="Reviewer Email" placeholder="Enter your email" />
+
+        <label for="rating">Portfolio Rating</label>
+        <select id="rating" name="Portfolio Rating">
+          <option value="5 Stars - Outstanding">⭐⭐⭐⭐⭐ Outstanding (5/5)</option>
+          <option value="4 Stars - Great">⭐⭐⭐⭐ Great (4/5)</option>
+          <option value="3 Stars - Good">⭐⭐⭐ Good (3/5)</option>
+          <option value="2 Stars - Needs Improvement">⭐⭐ Needs Improvement (2/5)</option>
+        </select>
+
+        <label for="comments">Your Feedback / Suggestions *</label>
+        <textarea id="comments" name="Feedback Comments" required placeholder="What did you like about the portfolio or projects? Any suggestions?"></textarea>
+
+        <div>
+          <button type="submit">⭐ Send Feedback to Email</button>
+          <button type="reset">Reset</button>
+        </div>
+
+      </form>
+    </div>
+
+  </div>
+
+  <footer>
+    Shaurya Doshi &nbsp;|&nbsp; &copy; 2026 &nbsp;|&nbsp;
+    <a href="mailto:shauryadoshi9@gmail.com">shauryadoshi9@gmail.com</a>
+  </footer>
+
+</body>
+</html>
